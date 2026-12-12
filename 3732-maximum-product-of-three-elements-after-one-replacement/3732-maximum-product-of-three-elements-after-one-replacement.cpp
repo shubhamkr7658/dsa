@@ -14,8 +14,6 @@ public:
             }
         }
         int temp=1e5;
-        long long ans=1LL *m1*m2;
-        ans*=temp;
-        return ans;
+        return  1LL *m1* m2*temp;
     }
 };
