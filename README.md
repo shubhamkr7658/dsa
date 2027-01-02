@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shubhamkr7658/dsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shubhamkr7658/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shubhamkr7658/dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3834-merge-adjacent-equal-elements](https://github.com/shubhamkr7658/dsa/tree/master/3834-merge-adjacent-equal-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shubhamkr7658/dsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/shubhamkr7658/dsa/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/shubhamkr7658/dsa/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1673-find-the-most-competitive-subsequence](https://github.com/shubhamkr7658/dsa/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2104-sum-of-subarray-ranges](https://github.com/shubhamkr7658/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shubhamkr7658/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3834-merge-adjacent-equal-elements](https://github.com/shubhamkr7658/dsa/tree/master/3834-merge-adjacent-equal-elements) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/shubhamkr7658/dsa/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shubhamkr7658/dsa/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shubhamkr7658/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3834-merge-adjacent-equal-elements](https://github.com/shubhamkr7658/dsa/tree/master/3834-merge-adjacent-equal-elements) |
 | [4039-sum-of-decoded-numbers](https://github.com/shubhamkr7658/dsa/tree/master/4039-sum-of-decoded-numbers) |
 ## String Matching
 |  |
